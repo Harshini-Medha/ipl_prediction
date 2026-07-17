@@ -1,0 +1,56 @@
+(dp0
+I0
+S'Rajasthan Royals'
+p1
+sI1
+S'Gujarat Titans'
+p2
+sI2
+S'Royal Challengers Bangalore'
+p3
+sI3
+S'Lucknow Super Giants'
+p4
+sI4
+S'Sunrisers Hyderabad'
+p5
+sI5
+S'Punjab Kings'
+p6
+sI6
+S'Delhi Capitals'
+p7
+sI7
+S'Mumbai Indians'
+p8
+sI8
+S'Chennai Super Kings'
+p9
+sI9
+S'Kolkata Knight Riders'
+p10
+sI10
+S'Kings XI Punjab'
+p11
+sI11
+S'Delhi Daredevils'
+p12
+sI12
+S'Rising Pune Supergiant'
+p13
+sI13
+S'Gujarat Lions'
+p14
+sI14
+S'Rising Pune Supergiants'
+p15
+sI15
+S'Pune Warriors'
+p16
+sI16
+S'Deccan Chargers'
+p17
+sI17
+S'Kochi Tuskers Kerala'
+p18
+s.
